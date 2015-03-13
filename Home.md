@@ -11,8 +11,8 @@ In order to facilitate skin file modding, a number of property fields have been 
  This property holds the folder under which full size DVDArt images are stored.  By default, this resolves to *_thumbspath_\MovingPictures\DVDArt\FullSize*
 
  In a skin file, this can be used as follows:
-` 
-<!-- m3rcury : Rotating DVDArt -->
+
+`<!-- m3rcury : Rotating DVDArt -->
     <control>
       <description>Rotating Movie disc</description>
       <type>image</type>
@@ -26,8 +26,7 @@ In order to facilitate skin file modding, a number of property fields have been 
       <visible>facadeview.list+control.isvisible(50)+Control.HasThumb(90)</visible>
       <animation effect="rotate" delay="0" end="-360" centre="475,258" time="8000" loop="true" condition="true">Conditional</animation>
     </control>
-<!-- m3rcury : Rotating DVDArt -->
-`
+<!-- m3rcury : Rotating DVDArt -->`
 
   * *#MovingPictures.ClearArt*
  This property holds the folder under which full size ClearArt images are stored.  By default, this resolves to *_thumbspath_\MovingPictures\ClearArt\FullSize*
