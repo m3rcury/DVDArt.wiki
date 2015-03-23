@@ -3,11 +3,7 @@
 This plugin scans your MovingPictures, My Films, My Videos, TVSeries and Music databases to download available Artwork from the fanart.tv and themoviedb.org websites.
 
 
-```
-{{paypal>encrypted-button-value-from-paypal}}
-```
-
-You can get your encrypted button value here: [PayPal Donation Button](https://www.paypal.com/us/cgi-bin/?cmd=_donate-intro-outside)
+![](https://www.paypal.com/en_US/i/btn/btn_donateCC_LG.gif) [PayPal Donation Button](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=7MDF77KKTGKAJ&lc=MT&item_name=DVDArt%20plugin%20support&currency_code=EUR&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted)
 
 
 ## Screenshots
