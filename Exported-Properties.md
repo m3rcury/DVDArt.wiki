@@ -6,7 +6,8 @@ In order to facilitate skin file modding, a number of property fields have been 
 
 ### Details
 
-#MovingPictures.DVDArt
+**#MovingPictures.DVDArt**
+
 This property holds the folder under which full size DVDArt images are stored. By default, this resolves to **thumbspath\MovingPictures\DVDArt\FullSize**
 
 In a skin file, this can be used as follows: 
@@ -25,9 +26,11 @@ In a skin file, this can be used as follows:
    <visible>facadeview.list+control.isvisible(50)+Control.HasThumb(90)</visible>
    <animation effect="rotate" delay="0" end="-360" centre="475,258" time="8000" loop="true" condition="true">Conditional</animation>
 </control>
-<!-- m3rcury : Rotating DVDArt -->```
+<!-- m3rcury : Rotating DVDArt -->
+```
 
-#MovingPictures.ClearArt
+**#MovingPictures.ClearArt**
+
 This property holds the folder under which full size ClearArt images are stored. By default, this resolves to **thumbspath\MovingPictures\ClearArt\FullSize**
 
 In a skin file, this can be used as follows: 
@@ -45,9 +48,11 @@ In a skin file, this can be used as follows:
    <texture>#MovingPictures.ClearArt\#MovingPictures.SelectedMovie.imdb_id.png</texture>
    <visible>string.contains(#Play.Current.Thumb,MovingPictures)</visible>
 </control>
-<!-- m3rcury - ClearArt -->```
+<!-- m3rcury - ClearArt -->
+```
 
-#MovingPictures.ClearLogo
+**#MovingPictures.ClearLogo**
+
 This property holds the folder under which full size ClearLogo images are stored. By default, this resolves to **thumbspath\MovingPictures\ClearLogo\FullSize**
 
 In a skin file, this can be used as follows: 
@@ -66,9 +71,11 @@ In a skin file, this can be used as follows:
    <visible>!control.isvisible(50)+!control.isvisible(51)+!control.hasfocus(667)</visible>
    <animation effect="fade" time="250" delay="0">VisibleChange</animation>
 </control>
-<!-- m3rcury - ClearLogo -->```
+<!-- m3rcury - ClearLogo -->
+```
 
-#MovingPictures.Banner
+**#MovingPictures.Banner**
+
 This property holds the folder under which full size Banner images are stored. By default, this resolves to **thumbspath\MovingPictures\Banner\FullSize**
 
 In a skin file, this can be used as follows: 
@@ -85,9 +92,11 @@ In a skin file, this can be used as follows:
    <texture>#MovingPictures.Banner\#MovingPictures.SelectedMovie.imdb_id.png</texture>
    <visible>string.contains(#Play.Current.Thumb,MovingPictures)</visible>
 </control>
-<!-- m3rcury - Banner -->```
+<!-- m3rcury - Banner -->
+```
 
-#Person.Thumb
+**#Person.Thumb**
+
 This property holds the folder under which Actors, Writers and Directors photos are stored. By default, this resolves to **thumbspath\Actors**
 
 In a skin file, this can be used as follows: 
@@ -121,9 +130,11 @@ In a skin file, this can be used as follows:
    <animation effect="fade" time="250">WindowOpen</animation>
    <animation effect="fade" time="250">WindowClose</animation> <visible>control.isvisible(51)</visible>
 </control>
-<!-- m3rcury -->```
+<!-- m3rcury -->
+```
 
-#TVSeries.ClearArt
+**#TVSeries.ClearArt**
+
 This property holds the folder under which full size ClearArt images are stored. By default, this resolves to **thumbspath\TVSeries\ClearArt\FullSize**
 
 In a skin file, this can be used as follows: 
@@ -139,9 +150,11 @@ In a skin file, this can be used as follows:
    <visible>[[control.isvisible(1237)|control.isvisible(1238)]+control.isvisible(1242)]+facadeview.list</visible>
    <animation effect="fade" time="250" delay="0">WindowClose</animation>
 </control>
-<!-- m3rcury - ClearArt -->```
+<!-- m3rcury - ClearArt -->
+```
 
-#TVSeries.ClearLogo
+**#TVSeries.ClearLogo**
+
 This property holds the folder under which full size ClearLogo images are stored. By default, this resolves to **thumbspath\TVSeries\ClearLogo\FullSize**
 
 In a skin file, this can be used as follows: 
@@ -157,7 +170,8 @@ In a skin file, this can be used as follows:
    <visible>control.isvisible(1239)+facadeview.list</visible>
    <animation effect="fade" time="250" delay="0">WindowClose</animation>
 </control>
-<!-- m3rcury - ClearLogo -->```
+<!-- m3rcury - ClearLogo -->
+```
 
 To display TVSeries ClearLogo in VideoOSD, change the TVSeries.SkinSettings.xml as follows: 
 ```xml
@@ -168,23 +182,17 @@ To display TVSeries ClearLogo in VideoOSD, change the TVSeries.SkinSettings.xml 
    <value><![CDATA[thumbs\TVSeries\ClearArt\FullSize\<Series.ID>.png]]></value>
    </property>
    <!-- You can define multiple properties -->
-</videoplayimages>```
+</videoplayimages>
+```
 
-#Music.CDArt
+**#Music.CDArt**
 
 This property holds the folder under which full size Album CDArt images are stored. By default, this resolves to **thumbspath\Music\CDArt\FullSize**
 
-#Music.Banner
+**#Music.Banner**
 
 This property holds the folder under which full size Artist Banner images are stored. By default, this resolves to **thumbspath\Music\Banner\FullSize**
 
-#Music.ClearLogo
+**#Music.ClearLogo**
 
-This property holds the folder under which full size Artist Clear Logo images are stored. By default, this resolves to thumbspath\Music\ClearLogo\FullSize
-***
-
-***
-
-***
-
-***
+This property holds the folder under which full size Artist Clear Logo images are stored. By default, this resolves to **thumbspath\Music\ClearLogo\FullSize**
