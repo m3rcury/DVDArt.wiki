@@ -126,41 +126,41 @@
 
 ### Artists
 
-Banners
+#### Banners
 
 ![](https://raw.githubusercontent.com/m3rcury/DVDArt/master/Wiki/screens/music_artist_1.jpg)
 
-Clear Logo
+#### Clear Logo
 
 ![](https://raw.githubusercontent.com/m3rcury/DVDArt/master/Wiki/screens/music_artist_2.jpg)
 
-Artist Context Menu
+#### Artist Context Menu
 
 ![](https://raw.githubusercontent.com/m3rcury/DVDArt/master/Wiki/screens/music_artist_cm.jpg)
 
-Manually upload artwork
+#### Manually upload artwork
 
 ![](https://raw.githubusercontent.com/m3rcury/DVDArt/master/Wiki/screens/music_manual_upload_1.jpg)
 
 ### Album
 
-CDArt
+#### CDArt
 
 ![](https://raw.githubusercontent.com/m3rcury/DVDArt/master/Wiki/screens/music_album.jpg)
 
-Album Context Menu
+#### Album Context Menu
 
 ![](https://raw.githubusercontent.com/m3rcury/DVDArt/master/Wiki/screens/music_album_cm.jpg)
 
-Music missing artwork
+#### Music missing artwork
 
 ![](https://raw.githubusercontent.com/m3rcury/DVDArt/master/Wiki/screens/music_missing_cm.jpg)
 
-Manually upload artwork
+#### Manually upload artwork
 
 ![](https://raw.githubusercontent.com/m3rcury/DVDArt/master/Wiki/screens/music_manual_upload_2.jpg)
 
-You can change the MBID of either an artist or an album
+#### You can change the MBID of either an artist or an album
 
 ![](https://raw.githubusercontent.com/m3rcury/DVDArt/master/Wiki/screens/music_change_mbid.jpg)
 
